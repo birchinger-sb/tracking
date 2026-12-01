@@ -1038,6 +1038,19 @@
       "defect": false,
       "defectNote": "",
       "updatedAt": "2026-11-23T10:40:29.337Z"
+    },
+    {
+      "id": "mx4ec5u2qafsa3",
+      "name": "MCS Master Climate Solutions B 3PTC",
+      "type": "Heizlüfter",
+      "group": "fahrzeug",
+      "identifier": "HL 0011",
+      "color": "#3e6fb0",
+      "note": "Beschaffung durch Meinzinger ca. KW47/2026 Daeschler; SN.: 89C45006624; 3 KW",
+      "active": true,
+      "defect": false,
+      "defectNote": "",
+      "updatedAt": "2026-12-01T07:49:33.962Z"
     }
   ],
   "bookings": [
@@ -2796,5 +2809,5 @@
       "deletedAt": "2026-11-23T10:45:33.186Z"
     }
   ],
-  "updatedAt": "2026-12-01T04:45:06.282Z"
+  "updatedAt": "2026-12-01T07:49:34.376Z"
 }
