@@ -2382,6 +2382,22 @@
       "_s": 1796014800000,
       "_e": 1796659200000,
       "_lane": 7
+    },
+    {
+      "id": "mx767y57ghscdx",
+      "assetId": "wz0010",
+      "location": "Brunnleite",
+      "responsibleId": "ms2uahzle9xhfa",
+      "responsible": "Thomas Gürster",
+      "note": "",
+      "start": "2026-12-03T06:00",
+      "end": "2026-12-17T17:00",
+      "allDay": false,
+      "returnedAt": null,
+      "updatedAt": "2026-12-03T06:25:38.972Z",
+      "_s": 1796274000000,
+      "_e": 1797523200000,
+      "_lane": 1
     }
   ],
   "responsibles": [
@@ -2809,5 +2825,5 @@
       "deletedAt": "2026-11-23T10:45:33.186Z"
     }
   ],
-  "updatedAt": "2026-12-01T13:42:57.068Z"
+  "updatedAt": "2026-12-03T06:25:39.547Z"
 }
