@@ -2279,12 +2279,12 @@
       "responsible": "Thomas Blomenhofer",
       "note": "wurde mit 5 m Kabel ausgegeben",
       "start": "2026-11-12T08:00",
-      "end": "2026-12-07T10:00",
+      "end": "2026-12-14T10:00",
       "allDay": false,
       "returnedAt": null,
-      "updatedAt": "2026-12-01T04:44:47.115Z",
+      "updatedAt": "2026-12-09T06:10:05.952Z",
       "_s": 1794466800000,
-      "_e": 1796634000000,
+      "_e": 1797238800000,
       "_lane": 9
     },
     {
@@ -2825,5 +2825,5 @@
       "deletedAt": "2026-11-23T10:45:33.186Z"
     }
   ],
-  "updatedAt": "2026-12-09T06:09:37.338Z"
+  "updatedAt": "2026-12-09T06:10:06.526Z"
 }
