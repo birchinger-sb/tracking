@@ -162,11 +162,11 @@
       "group": "werkzeug",
       "identifier": "RP 0003",
       "color": "#f9e401",
-      "note": "S/N: 11786131 · Beschaffung: 12.07.2023 · Zubehör: ohne Zubehör · Lieferant: Wacker Neuson Regenstauf · Ersatzbeschaffung für defekte kleine blaue Rüttelplatte",
+      "note": "S/N: 11786131 · Beschaffung: 12.07.2023 · Zubehör: Gummimatte für Pflaster Beschaffung KW50/2026 durch Meinzinger · Lieferant: Wacker Neuson Regenstauf · Ersatzbeschaffung für defekte kleine blaue Rüttelplatte",
       "active": true,
       "defect": false,
       "defectNote": "",
-      "updatedAt": "2026-07-14T09:53:37.236Z"
+      "updatedAt": "2026-12-09T06:51:57.992Z"
     },
     {
       "id": "wz0006",
@@ -2825,5 +2825,5 @@
       "deletedAt": "2026-11-23T10:45:33.186Z"
     }
   ],
-  "updatedAt": "2026-12-09T06:50:16.235Z"
+  "updatedAt": "2026-12-09T06:51:58.826Z"
 }
