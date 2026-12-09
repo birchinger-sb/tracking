@@ -2398,6 +2398,19 @@
       "_s": 1796274000000,
       "_e": 1797523200000,
       "_lane": 1
+    },
+    {
+      "id": "mxfrvc0vgahhhl",
+      "assetId": "wz0005",
+      "location": "v.d. Tann Straße",
+      "responsibleId": "mrumwyot43lwpp",
+      "responsible": "Herbert Meinzinger",
+      "note": "",
+      "start": "2026-12-09T06:00",
+      "end": "2026-12-14T17:00",
+      "allDay": false,
+      "returnedAt": null,
+      "updatedAt": "2026-12-09T06:53:51.391Z"
     }
   ],
   "responsibles": [
@@ -2825,5 +2838,5 @@
       "deletedAt": "2026-11-23T10:45:33.186Z"
     }
   ],
-  "updatedAt": "2026-12-09T06:53:02.533Z"
+  "updatedAt": "2026-12-09T06:53:51.978Z"
 }
