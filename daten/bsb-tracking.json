@@ -2407,10 +2407,10 @@
       "responsible": "Herbert Meinzinger",
       "note": "",
       "start": "2026-12-09T06:00",
-      "end": "2026-12-14T17:00",
+      "end": "2026-12-16T17:00",
       "allDay": false,
       "returnedAt": null,
-      "updatedAt": "2026-12-09T06:53:51.391Z"
+      "updatedAt": "2026-12-15T04:44:08.233Z"
     },
     {
       "id": "mxg2fzp4rucgyu",
@@ -2851,5 +2851,5 @@
       "deletedAt": "2026-11-23T10:45:33.186Z"
     }
   ],
-  "updatedAt": "2026-12-14T11:44:48.387Z"
+  "updatedAt": "2026-12-15T04:44:08.664Z"
 }
