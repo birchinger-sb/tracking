@@ -2247,13 +2247,13 @@
       "responsible": "Thomas Blomenhofer",
       "note": "Ausgegeben mit einer Kabeltrommel",
       "start": "2026-11-05T06:00",
-      "end": "2026-12-16T18:00",
+      "end": "2027-01-11T18:00",
       "allDay": false,
       "returnedAt": null,
-      "updatedAt": "2026-12-10T05:37:18.202Z",
+      "updatedAt": "2026-12-17T05:40:40.373Z",
       "_s": 1793854800000,
-      "_e": 1797440400000,
-      "_lane": 8
+      "_e": 1799686800000,
+      "_lane": 0
     },
     {
       "id": "mw346iz8gkbibc",
@@ -2854,5 +2854,5 @@
       "deletedAt": "2026-11-23T10:45:33.186Z"
     }
   ],
-  "updatedAt": "2026-12-17T05:40:23.220Z"
+  "updatedAt": "2026-12-17T05:40:40.800Z"
 }
