@@ -2215,13 +2215,13 @@
       "responsible": "Bernhard Eigenstetter",
       "note": "",
       "start": "2026-10-21T08:00",
-      "end": "2026-12-16T17:00",
+      "end": "2026-12-17T05:56",
       "allDay": false,
-      "returnedAt": null,
-      "updatedAt": "2026-12-15T04:44:17.159Z",
+      "returnedAt": "2026-12-17T04:56:44.452Z",
+      "updatedAt": "2026-12-17T04:56:44.453Z",
       "_s": 1792562400000,
-      "_e": 1797436800000,
-      "_lane": 7
+      "_e": 1797483360000,
+      "_lane": 1
     },
     {
       "id": "mvq7gvejoi1za5",
@@ -2851,5 +2851,5 @@
       "deletedAt": "2026-11-23T10:45:33.186Z"
     }
   ],
-  "updatedAt": "2026-12-15T04:44:17.588Z"
+  "updatedAt": "2026-12-17T04:56:45.025Z"
 }
